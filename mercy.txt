@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mercy Chepkemoi - Portfolio</title>
+  <!-- Link to external CSS file -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- ================= HEADER / NAVIGATION ================= -->
+  <header class="navigation">
+    <!-- Portfolio Owner's Name -->
+    <h1>Mercy Chepkemoi</h1>
+
+    <div class="">
+      <!-- Profile Logo -->
+      <figure class="logo">
+        <img width="100" height="100" src="images/photo.jpg" alt="my logo">
+      </figure>
+
+      <!-- Navigation Menu -->
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= ABOUT SECTION ================= -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am an enthusiastic and self-motivated individual with a strong foundation in IT.
+      I was privileged to undertake certifications in Cisco Certified Network Associate.
+      A passionate IT graduate ready to solve real-world problems through technology and innovation.
+    </p>
+  </section>
+
+  <!-- ================= TECHNICAL SKILLS ================= -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <ol type="i">
+      <li>Graphics design</li>
+      <li>End user support</li>
+      <li>Network Management</li>
+      <li>Information security</li>
+      <li>Software development</li>
+      <li>Troubleshooting</li>
+      <li>Database design</li>
+      <li>Data analytics</li>
+    </ol>
+  </section>
+
+  <!-- ================= SOFT SKILLS ================= -->
+  <section id="skills">
+    <h3>Soft Skills</h3>
+    <ol type="1">
+      <li>Interpersonal relations</li>
+      <li>Excellent Communication</li>
+      <li>Time Management</li>
+      <li>Digital marketing</li>
+      <li>Sales and marketing</li>
+      <li>Data entry</li>
+    </ol>
+  </section>
+
+  <!-- ================= PROGRAMMING LANGUAGES ================= -->
+  <section id="Programming languages">
+    <h3>Programming Languages Proficiency</h3>
+    <ul>
+      <li>Python</li>
+      <li>C++</li>
+      <li>JavaScript</li>
+    </ul>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div>
+      <h3>My Portfolio Website</h3>
+      <p>A personal portfolio created with HTML, CSS...</p>
+    </div>
+    <div>
+      <h4>My First HTML Project</h4>
+      <p>Welcome to my first website!!</p>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT INFORMATION ================= -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: mercymazuri@gnail.com</p>
+    <p>LinkedIn: miss Mercy</p>
+    <p>Facebook: miss mercy zael</p>
+    <p>Twitter (X): @miss_mercy</p>
+    <p>TikTok: lioness</p>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <p>Thank you so much for visiting, I hope to see you soon!!!!!</p>
+  </footer>
+
+</body>
+</html>

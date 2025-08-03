@@ -1,0 +1,200 @@
+
+/* ===============================
+   BASE STYLES & VARIABLES
+   =============================== */
+:root {
+    --PRIMARY: wheat;              /* Main accent color */
+    --TEXT-DARK: #222;             /* Dark text for contrast */
+    --TEXT-LIGHT: #fff;            /* Light text for contrast */
+    --MAIN-BG: #1C1E2C;            /* Main background (unused in this theme) */
+    --MAIN-TEXT: green;            /* Main text highlight (unused here) */
+    --BG-LIGHT: #fff;              /* Light card background */
+    --SECONDARY-TEXT: white;       /* Secondary text color */
+    --SHADOW: rgba(0, 0, 0, 0.2) 0px 12px 28px 0px,
+              rgba(0, 0, 0, 0.1) 0px 2px 4px 0px,
+              rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset; /* Shadow effect */
+}
+
+/* Smooth scrolling for anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ===============================
+   BODY STYLES
+   =============================== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--PRIMARY); /* Set background to primary color */
+    color: var(--TEXT-DARK);          /* Default text color */
+    line-height: 1.6;
+}
+
+/* ===============================
+   HEADER SECTION
+   =============================== */
+header.navigation {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    background: var(--PRIMARY); /* Same as body background for cohesion */
+    color: var(--TEXT-LIGHT);
+}
+
+/* Portfolio title styling */
+header.navigation > h1 {
+    font-size: 1.8em;
+    font-style: italic;
+    margin: 0;
+    color: black; /* Stand out against wheat background */
+    text-shadow: 1px 1px rgba(0,0,0,0.3);
+}
+
+/* ===============================
+   HEADER CONTAINER (Logo + Nav)
+   =============================== */
+header.navigation > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 900px;
+    padding: 10px;
+    box-shadow: var(--SHADOW);
+    background: var(--BG-LIGHT); /* White background card for contrast */
+    border-radius: 10px;
+    position: relative;
+}
+
+/* ===============================
+   LOGO
+   =============================== */
+figure.logo {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+}
+figure.logo img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 50%;              /* Circular image */
+    border: 4px solid green;         /* Border matches main accent */
+}
+
+/* ===============================
+   NAVIGATION MENU
+   =============================== */
+header.navigation > div > nav {
+    margin-left: 20px;
+    flex: 1;
+}
+
+header.navigation > div > nav > ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: flex-end;
+    padding: 0;
+    margin: 0;
+}
+
+header.navigation > div > nav > ul > li {
+    list-style: none;
+}
+
+header.navigation > div > nav > ul > li > a {
+    text-decoration: none;
+    color: var(--TEXT-DARK); /* Dark text for readability */
+    background: rgba(0, 0, 0, 0.05); /* Light background for buttons */
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+header.navigation > div > nav > ul > li > a:hover {
+    background: var(--PRIMARY);  /* Button hover effect */
+    color: var(--TEXT-LIGHT);
+}
+
+/* ===============================
+   SECTIONS (Content Cards)
+   =============================== */
+section {
+    background: var(--BG-LIGHT);  /* White card background */
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 900px;
+    border-radius: 10px;
+    box-shadow: var(--SHADOW);
+
+    /* Animation defaults */
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+/* Add delay for each section for staggered animation */
+section:nth-of-type(2) { animation-delay: 0.2s; }
+section:nth-of-type(3) { animation-delay: 0.4s; }
+section:nth-of-type(4) { animation-delay: 0.6s; }
+section:nth-of-type(5) { animation-delay: 0.8s; }
+
+/* ===============================
+   SCROLL ANIMATION KEYFRAMES
+   =============================== */
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Section headings */
+section h2, section h3 {
+    color: var(--PRIMARY);
+    margin-top: 0;
+}
+
+/* Paragraphs & list items */
+section p, section li {
+    color: var(--TEXT-DARK);
+}
+
+/* ===============================
+   LIST STYLES
+   =============================== */
+ol, ul {
+    padding-left: 20px;
+}
+li {
+    margin-bottom: 5px;
+}
+
+/* ===============================
+   FOOTER
+   =============================== */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: var(--PRIMARY);
+    color: black;
+    margin-top: 20px;
+    border-top: 2px solid rgba(255,255,255,0.2);
+}
+
+/* ===============================
+   RESPONSIVE DESIGN (Mobile View)
+   =============================== */
+@media (max-width: 768px) {
+    header.navigation > div {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    header.navigation > div > nav > ul {
+        justify-content: center;
+    }
+}
